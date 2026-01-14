@@ -3,17 +3,26 @@
  * @author
  * @version
  */
-public class Song {
+public class Song 
     //Fields-- what information do we want each Song to store?
-
-
-
+{
+private String artist;
+private String title;
+private int duration;
+private boolean liked;
+}
 
     /**
      * Constructor-- what information needs to be given to make a Song?
      * How will you handle 'liked' songs? It makes sense for a Song not be 'liked' by default
      */
-
+public Song(String a, String t, int d, boolean like)
+{
+    artist = a;
+    title = t;
+    duration = d;
+    liked = like;
+}
 
 
 

@@ -10,14 +10,17 @@ public class Playlist {
      * (CarDealership, Zoo) for structure on how this will look
      */
 
-
+private ArrayList<Song> playlist;
 
 
      /**
       * Constructor-- this doesn't need any parameters. You should just initialize the ArrayList and
       * then use additional methods to add Songs in one-by-one
       */
-
+public Playlist 
+{
+    playlist = new ArrayList<Song>();
+}
 
       
 
@@ -31,4 +34,30 @@ public class Playlist {
        * Determining the total duration of all songs
        * Removing all unliked songs from the playlist (careful with this one!)
        */
+
+    public void addSong(Song add1)
+    {
+        playlist.add(add1);
+    }
+
+    public void likeSong(String song)
+    {
+        for (int i = 0; i < playlist.size(); i++)
+        {
+            if (i == song)
+            {
+                playlist.get(i).getLiked(true);
+            }
+        }
+    }
+
+    public void removeSong()
+
+    public void getSongs()
+
+    public void getLikedSongs()
+
+    public void getTotalDuration()
+
+    public void unlikeSong()
 }
