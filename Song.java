@@ -10,7 +10,7 @@ private String artist;
 private String title;
 private int duration;
 private boolean liked;
-}
+
 
     /**
      * Constructor-- what information needs to be given to make a Song?
@@ -34,6 +34,22 @@ public Song(String a, String t, int d, boolean like)
       * song easily as well!
       * What kind of mutator (setter) methods will you need?
       */
+     public String getArtist()
+     {
+        return artist;
+     }
+     public String getTitle()
+     {
+        return title;
+     }
+     public int getDuration()
+     {
+        return duration;
+     }
+     public boolean getLiked()
+     {
+        return liked;
+     }
 
 
 }
