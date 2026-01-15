@@ -10,30 +10,28 @@ public class Playlist {
      * (CarDealership, Zoo) for structure on how this will look
      */
 
-private ArrayList<Song> playlist;
+    private ArrayList<Song> playlist;
+
+    /**
+     * Constructor-- this doesn't need any parameters. You should just initialize the ArrayList and
+     * then use additional methods to add Songs in one-by-one
+     */
+    public Playlist 
+    {
+        playlist = new ArrayList<Song>();
+    }
 
 
-     /**
-      * Constructor-- this doesn't need any parameters. You should just initialize the ArrayList and
-      * then use additional methods to add Songs in one-by-one
-      */
-public Playlist 
-{
-    playlist = new ArrayList<Song>();
-}
-
-      
-
-      /**
-       * Methods-- Remember that you need to be able to complete all of the following:
-       * Adding a song
-       * 'liking' a song
-       * Removing a specific song
-       * Examining all Songs (a String return or void print makes sense here)
-       * Examining a sublist of all liked songs
-       * Determining the total duration of all songs
-       * Removing all unliked songs from the playlist (careful with this one!)
-       */
+    /**
+     * Methods-- Remember that you need to be able to complete all of the following:
+     * Adding a song
+     * 'liking' a song
+     * Removing a specific song
+     * Examining all Songs (a String return or void print makes sense here)
+     * Examining a sublist of all liked songs
+     * Determining the total duration of all songs
+     * Removing all unliked songs from the playlist (careful with this one!)
+     */
 
     public void addSong(Song add1)
     {
@@ -46,18 +44,70 @@ public Playlist
         {
             if (i == song)
             {
-                playlist.get(i).getLiked(true);
+                i.setLiked(true);
             }
         }
     }
 
-    public void removeSong()
+    public void removeSong(String song)
+    {
+        for (int i = 0; i < playlist.size(); i++)
+        {
+            if (playlist.size() == 0)
+
+                if (playlist.get(i).getTitle.getTitle.equals(title))
+                {
+                    playlist.remove(i);
+                }
+        }
+    }
 
     public void getSongs()
+    {
+        for (int i = 0; i < playlist.size(); i++)
+        {
+            if (playlist.size() == 0) 
+            {
+                return "Playlist is empty.";
+            }
 
-    public void getLikedSongs()
+            String result = "";
+            for (int i = 0; i < playlist.size(); i++) 
+            {
+                result += (i + 1) + ". " + playlist.get(i).toString() + "\n";
+            }
+            return result;
+        }
 
-    public void getTotalDuration()
+        public void getLikedSongs()
+        {
+            for (int i = 0; i < playlist.size(); i++)
+            {
+                if (i.getliked().equals(true))
+                {
+                    return playlist.get(i);
+                }
+            }
+        }
 
-    public void unlikeSong()
+        public void getTotalDuration(String song)
+        {
+        int total = 0;
+        for (int i = 0; i < playlist.size(); i++) 
+        {
+            total += playlist.get(i).getDuration();
+        }
+        return total;
+        }
+
+    public void unlikeSong(String song)
+    {
+        for (int i = 0; i < playlist.size(); i++)
+        {
+            if (i == song)
+            {
+                i.setLiked(false);
+            }
+        }
+    }
 }
