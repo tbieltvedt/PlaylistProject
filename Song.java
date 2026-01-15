@@ -3,7 +3,7 @@
  * @author
  * @version
  */
-public class Song 
+public class Song()
     //Fields-- what information do we want each Song to store?
 {
 private String artist;

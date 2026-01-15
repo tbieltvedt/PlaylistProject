@@ -8,8 +8,15 @@
  */
 public class PlaylistTester {
     public static void main(String[] args) {
+
+        int testsPassed = 0;
+
         System.out.println("Initializing a Playlist...\n");
         //Make your playlist here
+        Playlist a = new Playlist();
+        testsPassed++;
+        System.out.println(testsPassed + "/11")
+        System.out.println();
 
         System.out.println("Adding songs to the Playlist...\n");
         /**
@@ -17,12 +24,22 @@ public class PlaylistTester {
          * is something like...
          * p.addSong(new Song(..., ..., ...))
          */
-
-
+        a.addSong(new Song(Bieber, Sorry, 200, false));
+        System.out.println("Added ''Sorry'' by Justin Bieber (3:20)");
+        a.addSong(new Song(Swift, Opalite, 235, true));
+        System.out.println("Added ''Opalite'' by Taylor Swift (3:55)");
+        a.addSong(new Song(Cyrus, Flowers, 200, false));
+        System.out.println("Added ''FLowers'' by Miley Cyrus (3:20)");
+        testsPassed++;
+        System.out.println(testsPassed + "/11")
+        System.out.println();
 
         System.out.println("Printing the songs...\n");
         //Print out all the songs in the playlist to verify it's working correctly
-
+        for (int i = 0; i < p.length(); i++ )
+        {
+            p.get(i).get
+        }
 
         System.out.println("\nLiking the songs in position X, Y, Z, etc....\n");
         //Once your songs are 'liked', this should be reflected in the next printout
