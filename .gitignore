@@ -1,3 +1,6 @@
+# Mac tracking file
+.DS_Store
+
 # Compiled class file
 *.class
 
