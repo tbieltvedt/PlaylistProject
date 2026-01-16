@@ -3,7 +3,7 @@
  * @author
  * @version
  */
-public class Song()
+public class Song
     //Fields-- what information do we want each Song to store?
 {
 private String artist;
@@ -49,6 +49,14 @@ public Song(String a, String t, int d, boolean like)
      public boolean getLiked()
      {
         return liked;
+     }
+     public String toString()
+     {
+         return " '' " + title + " '' by " + artist + "(" + duration + " seconds." ;
+     }
+     public void setLiked(boolean like)
+     {
+         liked = like;
      }
 
 
